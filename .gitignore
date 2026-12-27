@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Local config / editors
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# Large datasets
+/jpn_sentences.csv
+/jpn_sentences.tsv
+/innocent_corpus/
+/大辞泉/
